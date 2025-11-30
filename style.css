@@ -1,0 +1,22 @@
+
+#main-title {
+  color: blue;
+  background-color: hsl(210, 100%, 50%);
+  padding: 10px;
+}
+
+.intro-paragraph {
+  color: #8A2BE2;
+}
+
+#color-box {
+  background-color: lightyellow;
+  color: coral;
+  padding: 10px;
+  margin-top: 10px;
+}
+
+p:last-of-type {
+  background-color: rgba(0, 128, 0, 0.3);
+  padding: 5px;
+}
